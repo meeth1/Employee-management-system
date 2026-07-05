@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Website</title>
+</head>
+<body>
+    <h1>Welcome to employee database</h1>
+<table border="1">
+    <tr>
+        <th>Employee ID</th>
+        <th>Name</th>
+        <th>Location</th>
+        <th>Salary</th>
+        <th>Job Title</th>
+    </tr>
+    {% for employee in employees %}
+    <tr>
+        <td>{{ employee[0] }}</td>
+        <td>{{ employee[1] }}</td>
+        <td>{{ employee[2] }}</td>
+        <td>{{ employee[3] }}</td>
+        <td>{{ employee[4] }}</td>
+    </tr>
+    {% endfor %}
+</table>
+<h2>Add Employee</h2>
+
+<form method="POST" action="/">
+
+    Name:
+    <input
+    type="text"
+    name="name"
+    maxlength="100"
+    required
+>
+
+    Location:
+    <input
+    type="text"
+    name="location"
+    maxlength="100"
+    required
+>
+
+    Salary:
+    <input
+    type="number"
+    name="salary"
+    min="0"
+    max="999999"
+    required
+>
+
+    Job Title:
+    <input
+    type="text"
+    name="job_title"
+    maxlength="100"
+    required
+>
+
+    <button type="submit">Add Employee</button>
+
+</form>
+</body>
+</html>
