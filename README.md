@@ -119,7 +119,7 @@ Results in:
 |-------------|------|----------|---------|---------------------|
 | 4 | Emma | Tokyo | 91000.00 | Data Scientist |
 
-Notice that the employee ID does not need to be entered manually.
+
 
 ---
 
